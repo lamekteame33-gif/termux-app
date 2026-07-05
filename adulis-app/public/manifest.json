@@ -1,0 +1,16 @@
+{
+  "name": "Adulis: The Lost City",
+  "short_name": "Adulis",
+  "description": "Explore the history of the lost city of Adulis, Eritrea.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fafaf9",
+  "theme_color": "#78350f",
+  "icons": [
+    {
+      "src": "/globe.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
